@@ -1,0 +1,148 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2025-11-22T22:37:48.233396",
+    "data": {
+      "block_type": "genesis",
+      "message": "MediGuard AI Blockchain Initialized",
+      "timestamp": "2025-11-22T22:37:48.228790",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "system_info": {
+        "version": "1.0.0",
+        "purpose": "Medical Prediction Audit Trail"
+      }
+    },
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "2ee47be7c3e1cfa82712f2fb28bf8774a17316e439367099c90efd7c7ba05b66",
+    "nonce": 0
+  },
+  {
+    "index": 1,
+    "timestamp": "2025-11-22T22:40:04.544754",
+    "data": {
+      "block_type": "model_update",
+      "update_type": "model_loaded",
+      "previous_version": "none",
+      "new_version": "bulletproof_model",
+      "timestamp": "2025-11-22T22:40:04.544745",
+      "performance_metrics": {
+        "status": "loaded_successfully"
+      },
+      "features_used": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ]
+    },
+    "previous_hash": "2ee47be7c3e1cfa82712f2fb28bf8774a17316e439367099c90efd7c7ba05b66",
+    "nonce": 749,
+    "hash": "00d8230be81b38e342d961d5b87140a41110184c760c7a215b7b7f7ddc092f2e"
+  },
+  {
+    "index": 2,
+    "timestamp": "2025-11-22T22:40:25.822116",
+    "data": {
+      "block_type": "model_update",
+      "update_type": "model_loaded",
+      "previous_version": "none",
+      "new_version": "bulletproof_model",
+      "timestamp": "2025-11-22T22:40:25.822104",
+      "performance_metrics": {
+        "status": "loaded_successfully"
+      },
+      "features_used": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ]
+    },
+    "previous_hash": "00d8230be81b38e342d961d5b87140a41110184c760c7a215b7b7f7ddc092f2e",
+    "nonce": 732,
+    "hash": "00797a43aed282efe0841441638bac76e6fff07b759476d4742035454516d6bb"
+  },
+  {
+    "index": 3,
+    "timestamp": "2025-11-22T22:45:33.526596",
+    "data": {
+      "block_type": "model_update",
+      "update_type": "model_loaded",
+      "previous_version": "none",
+      "new_version": "bulletproof_model",
+      "timestamp": "2025-11-22T22:45:33.526583",
+      "performance_metrics": {
+        "status": "loaded_successfully"
+      },
+      "features_used": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ]
+    },
+    "previous_hash": "00797a43aed282efe0841441638bac76e6fff07b759476d4742035454516d6bb",
+    "nonce": 233,
+    "hash": "0026a1836efa50cd3ea34d66c27158ff7b4501a46d2b610006f7f5f27afc7982"
+  }
+]
